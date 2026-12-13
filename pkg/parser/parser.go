@@ -122,7 +122,8 @@ func stateDuration(event event.SaltEvent) *time.Duration {
 		return nil
 	}
 
-	d := time.Duration(totalDuration * float64(time.Second))
+	// Salt reports each state duration in milliseconds.
+	d := time.Duration(totalDuration * float64(time.Millisecond))
 	return &d
 }
 
