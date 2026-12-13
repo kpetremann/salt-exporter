@@ -80,7 +80,7 @@ var expectedStateHighstateWithEnvReturn = event.SaltEvent{
 	IsTest:             false,
 	IsMock:             false,
 	StateModuleSuccess: new(true),
-	StateDuration:      new(time.Duration(14.258 * float64(time.Second))),
+	StateDuration:      new(time.Duration(14.258 * float64(time.Millisecond))),
 }
 
 func fakeStateHighstateWithEnvReturnEvent() []byte {
@@ -253,7 +253,7 @@ var expectedStateSlsReturn = event.SaltEvent{
 	IsTest:             false,
 	IsMock:             false,
 	StateModuleSuccess: new(true),
-	StateDuration:      new(time.Duration(0.481 * float64(time.Second))),
+	StateDuration:      new(time.Duration(0.481 * float64(time.Millisecond))),
 }
 
 func fakeStateSlsReturnEvent() []byte {
@@ -452,7 +452,7 @@ var expectedStateSingleReturn = event.SaltEvent{
 	IsTest:             false,
 	IsMock:             false,
 	StateModuleSuccess: new(true),
-	StateDuration:      new(time.Duration(0.49 * float64(time.Second))),
+	StateDuration:      new(time.Duration(0.49 * float64(time.Millisecond))),
 }
 
 func fakeStateSingleReturnEvent() []byte {
@@ -683,7 +683,7 @@ var expectedTestMockStateSlsReturn = event.SaltEvent{
 	IsTest:             true,
 	IsMock:             true,
 	StateModuleSuccess: new(false),
-	StateDuration:      new(time.Duration((0.481 + 0.579) * float64(time.Second))),
+	StateDuration:      new(time.Duration((0.481 + 0.579) * float64(time.Millisecond))),
 }
 
 func fakeTestMockStateSlsReturnEvent() []byte {
